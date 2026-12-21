@@ -35,4 +35,7 @@ This repository presents a computational genomics workflow for the genome-wide i
 * `02_domain_and_hmm_analysis/` — WRKY HMM profile, HMMER search outputs, genome assembly stats, and SMART domain architectures.
 * `03_phylogeny_and_structure/` — MAFFT alignment, RAxML Newick partitions, phylogenetic tree figure, comparative WRKY gene distribution across plant species, and GSDS exon-intron diagrams.
 * `04_scripts/` — Python script for automated sequence statistics and physicochemical calculation.
-*
+
+
+---
+*© 2026 Alen Johnson. All rights reserved. Shared strictly for portfolio and recruitment demonstration.*
