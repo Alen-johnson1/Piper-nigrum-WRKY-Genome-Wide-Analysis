@@ -1,0 +1,52 @@
+                                         Number of scaffolds         45
+                                     Total size of scaffolds  761218309
+                                            Longest scaffold   48451882
+                                           Shortest scaffold      30593
+                                 Number of scaffolds > 1K nt         45 100.0%
+                                Number of scaffolds > 10K nt         45 100.0%
+                               Number of scaffolds > 100K nt         26  57.8%
+                                 Number of scaffolds > 1M nt         26  57.8%
+                                Number of scaffolds > 10M nt         26  57.8%
+                                          Mean scaffold size   16915962
+                                        Median scaffold size   20442519
+                                         N90 scaffold length   22167516
+                                          L90 scaffold count         22
+                                         N50 scaffold length   29812524
+                                          L50 scaffold count         11
+                                                 scaffold %A      30.71
+                                                 scaffold %C      19.00
+                                                 scaffold %G      19.01
+                                                 scaffold %T      30.70
+                                                 scaffold %N       0.59
+                                         scaffold %non-ACGTN       0.00
+                             Number of scaffold non-ACGTN nt          0
+
+                Percentage of assembly in scaffolded contigs      99.9%
+              Percentage of assembly in unscaffolded contigs       0.1%
+                      Average number of contigs per scaffold       23.3
+Average length of break (>25 Ns) between contigs in scaffold       4468
+
+                                           Number of contigs       1050
+                              Number of contigs in scaffolds       1034
+                          Number of contigs not in scaffolds         16
+                                       Total size of contigs  756723425
+                                              Longest contig    7839833
+                                             Shortest contig          0
+                                   Number of contigs > 1K nt       1046  99.6%
+                                  Number of contigs > 10K nt       1037  98.8%
+                                 Number of contigs > 100K nt        839  79.9%
+                                   Number of contigs > 1M nt        231  22.0%
+                                  Number of contigs > 10M nt          0   0.0%
+                                            Mean contig size     720689
+                                          Median contig size     358528
+                                           N90 contig length     354881
+                                            L90 contig count        530
+                                           N50 contig length    1573979
+                                            L50 contig count        141
+                                                   contig %A      30.89
+                                                   contig %C      19.11
+                                                   contig %G      19.12
+                                                   contig %T      30.88
+                                                   contig %N       0.00
+                                           contig %non-ACGTN       0.00
+                               Number of contig non-ACGTN nt          0
